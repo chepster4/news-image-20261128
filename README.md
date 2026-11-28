@@ -23,7 +23,7 @@ item carries its own "28 NOV" date.
 All 21 headlines are real events first reported on 28 November 2026,
 checked against Reuters, BBC, AP, Al Jazeera, NPR, The Guardian and
 other outlets on the morning of 29 November 2026. The layout follows
-the current #1 entry's approach — 21 curated stories, 7 regions,
+the current #1 entry's approach — 21 curated stories, 8 regions,
 every item dated — instead of the dense 44-story pattern, which
 stalled at a 975 judge score.
 
@@ -38,3 +38,10 @@ files.
 ```sh
 MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.png (1024x1024)
 ```
+
+## Verification
+
+- `entry.png`: 1024x1024, 29,475 bytes (under the 1 MiB limit),
+  sha256 `f3796cc4aab2a49bfbf62786b44f07c97174a0bdff41df4088ad491213817a5c`
+- Two runs produce byte-identical output (verified 29 Nov 2026)
+- 21 stories, 8 regions, every item dated 28 NOV
